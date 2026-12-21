@@ -1,0 +1,67 @@
+# One row per programme item of Feedback Computing. Read by tools/import_items.py. edition: the year.
+edition	kind	title	people	source
+2008	keynote	Cyber-physical Systems Research Challenges	Jeannette M. Wing#w/JeannetteMWing	http://www.controlofsystems.org/febid2008/program.htm
+2008	session	Control Methodologies and Tools	Yann Labit#17/4997	http://www.controlofsystems.org/febid2008/program.htm
+2008	paper	Simplified Control for Complex IT Systems Using Dimension Reduction	Xue Liu#l/XueLiu;Xiaoyun Zhu#00/6373;Jianguo Yao#34/6356-1;Zhikui Wang#99/3189;Sharad Singhal#11/3042	http://www.controlofsystems.org/febid2008/program.htm
+2008	paper	A model integrated framework for designing self-managing computing systems	Jia Bai#00/9612;Sherif Abdelwahed#a/SherifAbdelwahed	http://www.controlofsystems.org/febid2008/program.htm
+2008	paper	Frequency-Domain Reliability Analysis and Modeling of Networked Control Systems	Long Zheng#;Xue Liu#l/XueLiu	http://www.controlofsystems.org/febid2008/program.htm
+2008	paper	Towards Fault-Adaptive Control of Enterprise Computing Systems - A Position Paper	Dara Kusic#02/2179;Nagarajan Kandasamy#63/6537;Sherif Abdelwahed#a/SherifAbdelwahed;Geoff Jiang#47/4422	http://www.controlofsystems.org/febid2008/program.htm
+2008	session	Resource and Power Management	Sherif Abdelwahed#a/SherifAbdelwahed	http://www.controlofsystems.org/febid2008/program.htm
+2008	paper	Optimizing Concurrency Levels in the .NET ThreadPool: A Case Study of Controller Design and Implementation	Joseph L. Hellerstein#32/2459;Vance Morrison#33/8783;Eric Eilebrecht#18/8783	http://www.controlofsystems.org/febid2008/program.htm
+2008	paper	Applying Kalman Filters to Dynamic Resource Provisioning of Virtualized Server Applications	Evangelia Kalyvianaki#52/2675;Themistoklis Charalambous#58/7138;Steven Hand#69/6457	http://www.controlofsystems.org/febid2008/program.htm
+2008	paper	Feedback Control Algorithms for Power Management of Servers	Zhikui Wang#99/3189;Xiaoyun Zhu#00/6373;Cliff McCarthy#38/6207;Parthasarathy Ranganathan#12/6848;Vanish Talwar#59/3510	http://www.controlofsystems.org/febid2008/program.htm
+2008	session	Control of Sensors and Networks	Zhikui Wang#99/3189	http://www.controlofsystems.org/febid2008/program.htm
+2008	paper	Estimating Sensor Lifetime using an Event Based Control Strategy	Agostino Capponi#47/6649;Ling Shi#97/6316-1;Concetta Pilotto#65/559;Richard M. Murray#m/RichardMMurray	http://www.controlofsystems.org/febid2008/program.htm
+2008	paper	Sensor Network Lifetime Maximization Via Sensor Trees Construction and Scheduling	Ling Shi#97/6316-1;Agostino Capponi#47/6649;Karl Henrik Johansson#81/3323;Richard M. Murray#m/RichardMMurray	http://www.controlofsystems.org/febid2008/program.htm
+2008	paper	Network Anomaly Estimation for TCP/AQM Networks using an Observer	Yann Labit#17/4997;Frédéric Gouaisbaut#40/4692;Yassine Ariba#27/5857	http://www.controlofsystems.org/febid2008/program.htm
+2008	panel	Real-world considerations for Using Formal Techniques for Feedback Control in Computing and Network Systems	Joseph L. Hellerstein [moderator]#32/2459	http://www.controlofsystems.org/febid2008/program.htm
+2010	paper	Opportunities and challenges to unify workload, power, and cooling management in data centers	Zhikui Wang#99/3189;Niraj Tolia#t/NirajTolia;Cullen E. Bash#35/1777	dblp:conf/eurosys/WangTB10
+2010	paper	Automated control of Internet services	Jean Arnaud#05/2284	dblp:conf/eurosys/Arnaud10
+2010	paper	Control strategies for H.264 video decoding under resources constraints	Anne-Marie Alt#38/8783;Daniel Simon#96/2213	dblp:conf/eurosys/AltS10
+2010	paper	QoS-oriented control of server systems	Luc Malrait#07/7893	dblp:conf/eurosys/Malrait10
+2010	paper	Why feedback implementations fail: the importance of systematic testing	Joseph L. Hellerstein#32/2459	dblp:conf/eurosys/Hellerstein10
+2010	paper	Automated control for SLA-aware elastic clouds	Sara Bouchenak#91/2846	dblp:conf/eurosys/Bouchenak10
+2010	paper	A language approach to discrete control in computing	Éric Rutten#97/1236	dblp:conf/eurosys/Rutten10
+2011	keynote	Performance Management of Enterprise Applications: Are We There Yet?	Ludmila Cherkasova#88/4130	http://controlofsystems.org/febid2011/program
+2011	talk	Tutorial: Application of Predictive Control Techniques for Management of Enterprise Computer Systems	Sherif Abdelwahed#a/SherifAbdelwahed;Nagarajan Kandasamy#63/6537	http://controlofsystems.org/febid2011/program
+2011	paper	Adaptive Polling in VMware vCloud Director with Feedback Control	John Liang#152/4128;Xiaoyun Zhu#00/6373;Rajit Kambo#152/4117	http://controlofsystems.org/febid2011/program
+2011	paper	Performance Measurements and Modeling of Database Servers	Maria Kihl#62/1012;Gustav Cedersjö#145/3511;Anders Robertsson#69/2247;Bertil Aspernäs#	http://controlofsystems.org/febid2011/program
+2011	paper	Multi-step Ahead Response Time Prediction for Single Server Queuing Systems	Payam Amani#50/9977;Maria Kihl#62/1012;Anders Robertsson#69/2247	http://controlofsystems.org/febid2011/program
+2011	paper	Control-theoretical CPU Allocation: Design and Implementation with Feedback Control	Martina Maggio#02/8575;Henry Hoffmann#h/HenryHoffmann;Anant Agarwal#a/AAgarwal;Alberto Leva#16/5296	http://controlofsystems.org/febid2011/program
+2011	paper	SIP Overload Control: A Feedback Control Approach	Luca De Cicco#89/4748;Saverio Mascolo#68/4757	http://controlofsystems.org/febid2011/program
+2011	paper	Adaptive Virtual Resource Management with Fuzzy Model Predictive Control	Lixi Wang#09/10032;Ming Zhao#z/MingZhao2;Jing Xu#07/1951-12;José A. B. Fortes#j/JoseABFortes	http://controlofsystems.org/febid2011/program
+2011	paper	Case Studies in Discrete Control for Autonomic System Administration	Fabienne Boyer#54/50;Noël De Palma#58/3793;Gwenaël Delaval#60/5922;Olivier Gruber#52/5789;Éric Rutten#97/1236	http://controlofsystems.org/febid2011/program
+2012	keynote	Keynote	Jeffrey O. Kephart#10/3207	http://controlofsystems.org/FeedbackComputing2012/
+2012	paper	Towards a Passivity Framework for Power Control and Response Time Management in Cloud Computing	Michael D. Lemmon#09/6355	http://controlofsystems.org/FeedbackComputing2012/
+2013	keynote	Research Challenges in Feedback Computing: An Interdisciplinary Agenda	Tarek F. Abdelzaher#a/TarekFAbdelzaher	https://www.usenix.org/conference/feedbackcomputing13
+2013	session	Cloud Computing	Martina Maggio#02/8575	https://www.usenix.org/conference/feedbackcomputing13
+2013	paper	Modeling Mobile Cloud Computing Using Greenmetrics	Jong Hoon Ahnn#36/6369;Miodrag Potkonjak#p/MiodragPotkonjak	dblp:conf/feedback/AhnnP13
+2013	paper	On the Stability of a Market-Oriented Cloud Computing Model with Time-Varying Workloads	José-Marcio Luna#71/8369;Chaouki T. Abdallah#97/128;Gregory L. Heileman#21/1824	dblp:conf/feedback/LunaAH13
+2013	paper	Online Resource Management for Data Center with Energy Capping	A. Hasan Mahmud#135/1458;Shaolei Ren#60/4548	dblp:conf/feedback/MahmudR13
+2013	session	Resource Control	Éric Rutten#97/1236	https://www.usenix.org/conference/feedbackcomputing13
+2013	paper	Adaptive Control of Apache Web Server	Erik Reed#133/6843;Abe Ishihara#133/6846;Ole J. Mengshoel#58/2801	dblp:conf/feedback/ReedIM13
+2013	paper	Two-level Throughput and Latency IO Control for Parallel File Systems	Yiqi Xu#116/9532;Ming Zhao#z/MingZhao2	dblp:conf/feedback/Xu013
+2013	paper	Towards Model-based Management of Database Fragmentation	Asim Ali#145/8807;Rui Jia#118/4681;Abdelkarim Erradi#63/3982;Sherif Abdelwahed#a/SherifAbdelwahed;Rachid Hadjidj#36/6244	dblp:conf/feedback/AliJEAH13
+2013	session	Challenge Papers	Ole J. Mengshoel#58/2801	https://www.usenix.org/conference/feedbackcomputing13
+2013	paper	Cyber Physical System Challenges for Human-in-the-Loop Control	Sirajum Munir#04/2213;John A. Stankovic#s/JohnAStankovic;Chieh-Jan Mike Liang#92/445;Shan Lin#12/3912-1	dblp:conf/feedback/MunirSLL13
+2013	paper	Mobile Computing: Challenges and Opportunities for Autonomy and Feedback	Ole J. Mengshoel#58/2801;Bob Iannucci#45/7855;Abe Ishihara#133/6846	dblp:conf/feedback/MengshoelII13
+2013	paper	The Challenge of Cloud Control	Maria Kihl#62/1012;Erik Elmroth#36/2690;Johan Tordsson#03/2542;Karl-Erik Årzén#61/6056;Anders Robertsson#69/2247	dblp:conf/feedback/KihlETAR13
+2013	session	Systems and Tools	Zhikui Wang#99/3189	https://www.usenix.org/conference/feedbackcomputing13
+2013	paper	A Control Theoretic Approach to Analyzing Peer-to-Peer Searching	Gang Ding#92/1998	dblp:conf/feedback/Ding13
+2013	paper	Discrete Control for the Internet of Things and Smart Environments	Mengxuan Zhao#145/8777;Gilles Privat#47/4661;Éric Rutten#97/1236;Hassane Alla#70/5310	dblp:conf/feedback/ZhaoPRA13
+2013	paper	ARPE: A Tool To Build Equation Models of Computing Systems	Martina Maggio#02/8575;Henry Hoffmann#h/HenryHoffmann	dblp:conf/feedback/MaggioH13
+2014	session	Keynote	Bhuvan Urgaonkar#61/6430	https://www.usenix.org/conference/feedbackcomputing14
+2014	keynote	Resource Allocation and Networking in Clouds and Data Centers	R. Srikant#s/RSrikant	https://www.usenix.org/conference/feedbackcomputing14
+2014	session	Storage	Jie Liu#03/2134-1	https://www.usenix.org/conference/feedbackcomputing14
+2014	paper	Feedback Computing in Leadership Compute Systems	Raghul Gunasekaran#86/1044;Youngjae Kim#19/5848	dblp:conf/feedback/GunasekaranK14
+2014	paper	Group-based Energy Adaptation for Storage Systems	Muthukumar Murugan#33/10084;Krishna Kant#25/2574-1;Ajaykrishna Raghavan#150/5224;David H. C. Du#d/DHCDu	dblp:conf/feedback/MuruganKRD14
+2014	paper	Load Balancing of Heterogeneous Workloads in Memcached Clusters	Wei Zhang#10/4661-52;Jinho Hwang#68/425;Timothy Wood#w/TimothyWood;K. K. Ramakrishnan#r/KKRamakrishnan;H. Howie Huang#39/560	dblp:conf/feedback/ZhangHWRH14
+2014	session	Energy	Christopher Stewart#99/1798	https://www.usenix.org/conference/feedbackcomputing14
+2014	paper	Energy Efficient Soft Real-Time Computing through Cross-Layer Predictive Control	Guangyi Cao#52/11049;Arun Ravindran#91/4213	dblp:conf/feedback/CaoR14
+2014	paper	A Bidding Game for Generators in the Presence of Flexible Demand	Jayaram Raghuram#117/7273;George Kesidis#79/5571;Christopher Griffin#36/3318;Karl N. Levitt#l/KarlNLevitt;David J. Miller#66/3061-1;Jeff Rowe#22/3946;Anna Scaglione#61/1706	dblp:conf/feedback/RaghuramKGL0RS14
+2014	paper	E-cubed: End-to-End Energy Management of Virtual Desktop Infrastructure with Guaranteed Performance	Xing Fu#24/3836;Tariq Magdon-Ismail#150/5352;Vikram Makhija#150/5199;Rishi Bidarkar#150/5066;Anne M. Holler#50/5029	dblp:conf/feedback/FuMMBH14
+2014	paper	Demand Response of Data Centers: A Real-time Pricing Game Between Utilities in Smart Grid	Nguyen Hoang Tran#03/1312;Shaolei Ren#60/4548;Zhu Han#83/514;Sungman Jang#144/8291;Seung Il Moon#168/7941;Choong Seon Hong#73/1778	dblp:conf/feedback/TranRHJMH14
+2014	session	Potpourri	Timothy Wood#w/TimothyWood	https://www.usenix.org/conference/feedbackcomputing14
+2014	paper	A Model-based Approach to Self-Protection in SCADA Systems	Qian Chen#11/1394-19;Sherif Abdelwahed#a/SherifAbdelwahed	dblp:conf/feedback/ChenA14
+2014	paper	Utility-Based Control Feedback in a Digital Library Search Engine: Cases in CiteSeerX	Jian Wu#96/2744-6;Alexander Ororbia#160/1683;Kyle Williams#59/8213;Madian Khabsa#87/11087;Zhaohui Wu#54/6252-2;C. Lee Giles#g/CLeeGiles	dblp:conf/feedback/WuOWKWG14
+2014	paper	From the Outside Looking In: Probing Web APIs to Build Detailed Workload Profiles	Nan Deng#30/8779;Zichen Xu#57/7992-1;Christopher Stewart#99/1798;Xiaorui Wang#18/5637	dblp:conf/feedback/DengXSW14

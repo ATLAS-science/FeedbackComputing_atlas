@@ -1,0 +1,13 @@
+# Feedback Computing 2011 (6th Feedback Computing), held with ACSOS (ICAC) 2011
+# source: http://controlofsystems.org/febid2011/program (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+@keynote Performance Management of Enterprise Applications: Are We There Yet? | Ludmila Cherkasova {Ludmila Cherkasova Dblpiixebda}
+@talk Tutorial: Application of Predictive Control Techniques for Management of Enterprise Computer Systems | Sherif Abdelwahed {Sherif Abdelwahed Dblpaxsherifabdelwahed}; Nagarajan Kandasamy {Nagarajan Kandasamy Dblpgdxgfdh}
+Adaptive Polling in VMware vCloud Director with Feedback Control | John Liang {John Liang Dblpbfcxebci}; Xiaoyun Zhu {Xiaoyun Zhu Dblpaaxgdhd}; Rajit Kambo {Rajit Kambo Dblpbfcxebbh}
+Performance Measurements and Modeling of Database Servers | Maria Kihl {Maria Kihl Dblpgcxbabc}; Gustav Cedersjö {Gustav Cedersjö Dblpbefxdfbb}; Anders Robertsson {Anders Robertsson Dblpgjxcceh}; Bertil Aspernäs
+Multi-step Ahead Response Time Prediction for Single Server Queuing Systems | Payam Amani {Payam Amani Dblpfaxjjhh}; Maria Kihl {Maria Kihl Dblpgcxbabc}; Anders Robertsson {Anders Robertsson Dblpgjxcceh}
+Control-theoretical CPU Allocation: Design and Implementation with Feedback Control | Martina Maggio {Martina Maggio Dblpacxifhf}; Henry Hoffmann {Henry Hoffmann Dblphxhenryhoffmann}; Anant Agarwal {Anant Agarwal Dblpaxaagarwal}; Alberto Leva {Alberto Leva Dblpbgxfcjg}
+SIP Overload Control: A Feedback Control Approach | Luca De Cicco {Luca De Cicco Dblpijxehei}; Saverio Mascolo {Saverio Mascolo Dblpgixehfh}
+Adaptive Virtual Resource Management with Fuzzy Model Predictive Control | Lixi Wang {Lixi Wang Dblpajxbaadc}; Ming Zhao {Ming Zhao Dblpzxmingzhaoc}; Jing Xu {Jing Xu Dblpahxbjfbybc}; José A. B. Fortes {José A. B. Fortes Dblpjxjoseabfortes}
+Case Studies in Discrete Control for Autonomic System Administration | Fabienne Boyer {Fabienne Boyer Dblpfexfa}; Noël De Palma {Noël De Palma Dblpfixdhjd}; Gwenaël Delaval {Gwenaël Delaval Dblpgaxfjcc}; Olivier Gruber {Olivier Gruber Dblpfcxfhij}; Éric Rutten {Éric Rutten Dblpjhxbcdg}

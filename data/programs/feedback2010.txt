@@ -1,0 +1,11 @@
+# Feedback Computing 2010 (5th Feedback Computing), held with EuroSys 2010
+# source: dblp (conf/eurosys) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+Opportunities and challenges to unify workload, power, and cooling management in data centers | Zhikui Wang {Zhikui Wang Dblpjjxdbij}; Niraj Tolia {Niraj Tolia Dblptxnirajtolia}; Cullen E. Bash {Cullen E. Bash Dblpdfxbhhh}
+Automated control of Internet services | Jean Arnaud {Jean Arnaud Dblpafxccie}
+Control strategies for H.264 video decoding under resources constraints | Anne-Marie Alt {Anne-Marie Alt Dblpdixihid}; Daniel Simon {Daniel Simon Dblpjgxccbd}
+QoS-oriented control of server systems | Luc Malrait {Luc Malrait Dblpahxhijd}
+Why feedback implementations fail: the importance of systematic testing | Joseph L. Hellerstein {Joseph L. Hellerstein Dblpdcxcefj}
+Automated control for SLA-aware elastic clouds | Sara Bouchenak {Sara Bouchenak Dblpjbxcieg}
+A language approach to discrete control in computing | Éric Rutten {Éric Rutten Dblpjhxbcdg}
