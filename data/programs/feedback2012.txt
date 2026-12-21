@@ -1,0 +1,6 @@
+# Feedback Computing 2012 (7th Feedback Computing), held with ACSOS (ICAC) 2012
+# source: http://controlofsystems.org/FeedbackComputing2012/ (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+@keynote Keynote | Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah}
+Towards a Passivity Framework for Power Control and Response Time Management in Cloud Computing | Michael D. Lemmon {Michael D. Lemmon Dblpajxgdff}

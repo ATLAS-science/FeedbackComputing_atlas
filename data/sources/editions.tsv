@@ -1,0 +1,14 @@
+# One row per edition of Feedback Computing. Read by tools/import_items.py. host: the conference it met with (empty = on its own).
+n	year	own_number	host	dates	place	web
+1	2006	1	noms	April 3, 2006	Vancouver, Canada	http://www.controlofsystems.org/febid2006
+2	2007	2	im	May 25, 2007	Munich, Germany	http://www.controlofsystems.org/febid2007
+3	2008	3	sigmetrics	June 6, 2008	Annapolis, MD, USA	http://www.controlofsystems.org/febid2008/program.htm
+4	2009	4	cpsweek	April 16, 2009	San Francisco, CA, USA	http://www.controlofsystems.org/febid2009
+5	2010	5	eurosys	April 13, 2010	Paris, France	https://doi.org/10.1145/1791204
+6	2011	6	icac	June 14, 2011	Karlsruhe, Germany	http://controlofsystems.org/febid2011/program
+7	2012	7	icac	September 17, 2012	San Jose, CA, USA	http://controlofsystems.org/FeedbackComputing2012/
+8	2013	8	icac	June 25, 2013	San Jose, CA, USA	https://www.usenix.org/conference/feedbackcomputing13
+9	2014	9	icac	June 17, 2014	Philadelphia, PA, USA	https://www.usenix.org/conference/feedbackcomputing14
+10	2015	10	cpsweek	April 13, 2015	Seattle, WA, USA	
+11	2016	11	icac	July 19, 2016	Würzburg, Germany	https://web.cse.ohio-state.edu/~stewart.962/feedbackcomputing16/
+12	2017	12	icac	July 17-21, 2017	Columbus, OH, USA	https://ieeexplore.ieee.org/xpl/conhome/8004094/proceeding

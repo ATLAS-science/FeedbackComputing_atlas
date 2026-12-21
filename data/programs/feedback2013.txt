@@ -1,0 +1,20 @@
+# Feedback Computing 2013 (8th Feedback Computing), held with ACSOS (ICAC) 2013
+# source: https://www.usenix.org/conference/feedbackcomputing13; dblp (conf/feedback) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+@keynote Research Challenges in Feedback Computing: An Interdisciplinary Agenda | Tarek F. Abdelzaher {Tarek F. Abdelzaher Dblpaxtarekfabdelzaher}
+@session Cloud Computing | Martina Maggio {Martina Maggio Dblpacxifhf}
+Modeling Mobile Cloud Computing Using Greenmetrics | Jong Hoon Ahnn {Jong Hoon Ahnn Dblpdgxgdgj}; Miodrag Potkonjak {Miodrag Potkonjak Dblppxmiodragpotkonjak}
+On the Stability of a Market-Oriented Cloud Computing Model with Time-Varying Workloads | José-Marcio Luna {José-Marcio Luna Dblphbxidgj}; Chaouki T. Abdallah {Chaouki T. Abdallah Dblpjhxbci}; Gregory L. Heileman {Gregory L. Heileman Dblpcbxbice}
+Online Resource Management for Data Center with Energy Capping | A. Hasan Mahmud {A. Hasan Mahmud Dblpbdfxbefi}; Shaolei Ren {Shaolei Ren Dblpgaxefei}
+@session Resource Control | Éric Rutten {Éric Rutten Dblpjhxbcdg}
+Adaptive Control of Apache Web Server | Erik Reed {Erik Reed Dblpbddxgied}; Abe Ishihara {Abe Ishihara Dblpbddxgieg}; Ole J. Mengshoel {Ole J. Mengshoel Dblpfixciab}
+Two-level Throughput and Latency IO Control for Parallel File Systems | Yiqi Xu {Yiqi Xu Dblpbbgxjfdc}; Ming Zhao {Ming Zhao Dblpzxmingzhaoc}
+Towards Model-based Management of Database Fragmentation | Asim Ali {Asim Ali Dblpbefxiiah}; Rui Jia {Rui Jia Dblpbbixegib}; Abdelkarim Erradi {Abdelkarim Erradi Dblpgdxdjic}; Sherif Abdelwahed {Sherif Abdelwahed Dblpaxsherifabdelwahed}; Rachid Hadjidj {Rachid Hadjidj Dblpdgxgcee}
+@session Challenge Papers | Ole J. Mengshoel {Ole J. Mengshoel Dblpfixciab}
+Cyber Physical System Challenges for Human-in-the-Loop Control | Sirajum Munir {Sirajum Munir Dblpaexccbd}; John A. Stankovic {John A. Stankovic Dblpsxjohnastankovic}; Chieh-Jan Mike Liang {Chieh-Jan Mike Liang Dblpjcxeef}; Shan Lin {Shan Lin Dblpbcxdjbcyb}
+Mobile Computing: Challenges and Opportunities for Autonomy and Feedback | Ole J. Mengshoel {Ole J. Mengshoel Dblpfixciab}; Bob Iannucci {Bob Iannucci Dblpefxhiff}; Abe Ishihara {Abe Ishihara Dblpbddxgieg}
+The Challenge of Cloud Control | Maria Kihl {Maria Kihl Dblpgcxbabc}; Erik Elmroth {Erik Elmroth Dblpdgxcgja}; Johan Tordsson {Johan Tordsson Dblpadxcfec}; Karl-Erik Årzén {Karl-Erik Årzén Dblpgbxgafg}; Anders Robertsson {Anders Robertsson Dblpgjxcceh}
+@session Systems and Tools | Zhikui Wang {Zhikui Wang Dblpjjxdbij}
+A Control Theoretic Approach to Analyzing Peer-to-Peer Searching | Gang Ding {Gang Ding Dblpjcxbjji}
+Discrete Control for the Internet of Things and Smart Environments | Mengxuan Zhao {Mengxuan Zhao Dblpbefxihhh}; Gilles Privat {Gilles Privat Dblpehxeggb}; Éric Rutten {Éric Rutten Dblpjhxbcdg}; Hassane Alla {Hassane Alla Dblphaxfdba}
+ARPE: A Tool To Build Equation Models of Computing Systems | Martina Maggio {Martina Maggio Dblpacxifhf}; Henry Hoffmann {Henry Hoffmann Dblphxhenryhoffmann}

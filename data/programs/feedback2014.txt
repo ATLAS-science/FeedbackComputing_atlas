@@ -1,0 +1,18 @@
+# Feedback Computing 2014 (9th Feedback Computing), held with ACSOS (ICAC) 2014
+# source: https://www.usenix.org/conference/feedbackcomputing14; dblp (conf/feedback) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+@session Keynote | Bhuvan Urgaonkar {Bhuvan Urgaonkar Dblpgbxgeda}
+@keynote Resource Allocation and Networking in Clouds and Data Centers | R. Srikant {R. Srikant Dblpsxrsrikant}
+@session Storage | Jie Liu {Jie Liu Dblpadxcbdeyb}
+Feedback Computing in Leadership Compute Systems | Raghul Gunasekaran {Raghul Gunasekaran Dblpigxbaee}; Youngjae Kim {Youngjae Kim Dblpbjxfiei}
+Group-based Energy Adaptation for Storage Systems | Muthukumar Murugan {Muthukumar Murugan Dblpddxbaaie}; Krishna Kant {Krishna Kant Dblpcfxcfheyb}; Ajaykrishna Raghavan {Ajaykrishna Raghavan Dblpbfaxfcce}; David H. C. Du {David H. C. Du Dblpdxdhcdu}
+Load Balancing of Heterogeneous Workloads in Memcached Clusters | Wei Zhang {Wei Zhang Dblpbaxeggbyfc}; Jinho Hwang {Jinho Hwang Dblpgixecf}; Timothy Wood {Timothy Wood Dblpwxtimothywood}; K. K. Ramakrishnan {K. K. Ramakrishnan Dblprxkkramakrishnan}; H. Howie Huang {H. Howie Huang Dblpdjxfga}
+@session Energy | Christopher Stewart {Christopher Stewart Dblpjjxbhji}
+Energy Efficient Soft Real-Time Computing through Cross-Layer Predictive Control | Guangyi Cao {Guangyi Cao Dblpfcxbbaej}; Arun Ravindran {Arun Ravindran Dblpjbxecbd}
+A Bidding Game for Generators in the Presence of Flexible Demand | Jayaram Raghuram {Jayaram Raghuram Dblpbbhxhchd}; George Kesidis {George Kesidis Dblphjxffhb}; Christopher Griffin {Christopher Griffin Dblpdgxddbi}; Karl N. Levitt {Karl N. Levitt Dblplxkarlnlevitt}; David J. Miller {David J. Miller Dblpggxdagbyb}; Jeff Rowe {Jeff Rowe Dblpccxdjeg}; Anna Scaglione {Anna Scaglione Dblpgbxbhag}
+E-cubed: End-to-End Energy Management of Virtual Desktop Infrastructure with Guaranteed Performance | Xing Fu {Xing Fu Dblpcexdidg}; Tariq Magdon-Ismail {Tariq Magdon-Ismail Dblpbfaxfdfc}; Vikram Makhija {Vikram Makhija Dblpbfaxfbjj}; Rishi Bidarkar {Rishi Bidarkar Dblpbfaxfagg}; Anne M. Holler {Anne M. Holler Dblpfaxfacj}
+Demand Response of Data Centers: A Real-time Pricing Game Between Utilities in Smart Grid | Nguyen Hoang Tran {Nguyen Hoang Tran Dblpadxbdbc}; Shaolei Ren {Shaolei Ren Dblpgaxefei}; Zhu Han {Zhu Han Dblpidxfbe}; Sungman Jang {Sungman Jang Dblpbeexicjb}; Seung Il Moon {Seung Il Moon Dblpbgixhjeb}; Choong Seon Hong {Choong Seon Hong Dblphdxbhhi}
+@session Potpourri | Timothy Wood {Timothy Wood Dblpwxtimothywood}
+A Model-based Approach to Self-Protection in SCADA Systems | Qian Chen {Qian Chen Dblpbbxbdjeybj}; Sherif Abdelwahed {Sherif Abdelwahed Dblpaxsherifabdelwahed}
+Utility-Based Control Feedback in a Digital Library Search Engine: Cases in CiteSeerX | Jian Wu {Jian Wu Dblpjgxcheeyg}; Alexander Ororbia {Alexander Ororbia Dblpbgaxbgid}; Kyle Williams {Kyle Williams Dblpfjxicbd}; Madian Khabsa {Madian Khabsa Dblpihxbbaih}; Zhaohui Wu {Zhaohui Wu Dblpfexgcfcyc}; C. Lee Giles {C. Lee Giles Dblpgxcleegiles}
+From the Outside Looking In: Probing Web APIs to Build Detailed Workload Profiles | Nan Deng {Nan Deng Dblpdaxihhj}; Zichen Xu {Zichen Xu Dblpfhxhjjcyb}; Christopher Stewart {Christopher Stewart Dblpjjxbhji}; Xiaorui Wang {Xiaorui Wang Dblpbixfgdh}

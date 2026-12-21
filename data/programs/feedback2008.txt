@@ -1,0 +1,18 @@
+# Feedback Computing 2008 (3rd Feedback Computing), held with SIGMETRICS 2008
+# source: http://www.controlofsystems.org/febid2008/program.htm (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+@keynote Cyber-physical Systems Research Challenges | Jeannette M. Wing {Jeannette M. Wing Dblpwxjeannettemwing}
+@session Control Methodologies and Tools | Yann Labit {Yann Labit Dblpbhxejjh}
+Simplified Control for Complex IT Systems Using Dimension Reduction | Xue Liu {Xue Liu Dblplxxueliu}; Xiaoyun Zhu {Xiaoyun Zhu Dblpaaxgdhd}; Jianguo Yao {Jianguo Yao Dblpdexgdfgyb}; Zhikui Wang {Zhikui Wang Dblpjjxdbij}; Sharad Singhal {Sharad Singhal Dblpbbxdaec}
+A model integrated framework for designing self-managing computing systems | Jia Bai {Jia Bai Dblpaaxjgbc}; Sherif Abdelwahed {Sherif Abdelwahed Dblpaxsherifabdelwahed}
+Frequency-Domain Reliability Analysis and Modeling of Networked Control Systems | Long Zheng; Xue Liu {Xue Liu Dblplxxueliu}
+Towards Fault-Adaptive Control of Enterprise Computing Systems - A Position Paper | Dara Kusic {Dara Kusic Dblpacxcbhj}; Nagarajan Kandasamy {Nagarajan Kandasamy Dblpgdxgfdh}; Sherif Abdelwahed {Sherif Abdelwahed Dblpaxsherifabdelwahed}; Geoff Jiang {Geoff Jiang Dblpehxeecc}
+@session Resource and Power Management | Sherif Abdelwahed {Sherif Abdelwahed Dblpaxsherifabdelwahed}
+Optimizing Concurrency Levels in the .NET ThreadPool: A Case Study of Controller Design and Implementation | Joseph L. Hellerstein {Joseph L. Hellerstein Dblpdcxcefj}; Vance Morrison {Vance Morrison Dblpddxihid}; Eric Eilebrecht {Eric Eilebrecht Dblpbixihid}
+Applying Kalman Filters to Dynamic Resource Provisioning of Virtualized Server Applications | Evangelia Kalyvianaki {Evangelia Kalyvianaki Dblpfcxcghf}; Themistoklis Charalambous {Themistoklis Charalambous Dblpfixhbdi}; Steven Hand {Steven Hand Dblpgjxgefh}
+Feedback Control Algorithms for Power Management of Servers | Zhikui Wang {Zhikui Wang Dblpjjxdbij}; Xiaoyun Zhu {Xiaoyun Zhu Dblpaaxgdhd}; Cliff McCarthy {Cliff McCarthy Dblpdixgcah}; Parthasarathy Ranganathan {Parthasarathy Ranganathan Dblpbcxgiei}; Vanish Talwar {Vanish Talwar Dblpfjxdfba}
+@session Control of Sensors and Networks | Zhikui Wang {Zhikui Wang Dblpjjxdbij}
+Estimating Sensor Lifetime using an Event Based Control Strategy | Agostino Capponi {Agostino Capponi Dblpehxggej}; Ling Shi {Ling Shi Dblpjhxgdbgyb}; Concetta Pilotto {Concetta Pilotto Dblpgfxffj}; Richard M. Murray {Richard M. Murray Dblpmxrichardmmurray}
+Sensor Network Lifetime Maximization Via Sensor Trees Construction and Scheduling | Ling Shi {Ling Shi Dblpjhxgdbgyb}; Agostino Capponi {Agostino Capponi Dblpehxggej}; Karl Henrik Johansson {Karl Henrik Johansson Dblpibxddcd}; Richard M. Murray {Richard M. Murray Dblpmxrichardmmurray}
+Network Anomaly Estimation for TCP/AQM Networks using an Observer | Yann Labit {Yann Labit Dblpbhxejjh}; Frédéric Gouaisbaut {Frédéric Gouaisbaut Dblpeaxegjc}; Yassine Ariba {Yassine Ariba Dblpchxfifh}
+@panel Real-world considerations for Using Formal Techniques for Feedback Control in Computing and Network Systems | Joseph L. Hellerstein {Joseph L. Hellerstein Dblpdcxcefj} [moderator]
