@@ -12,8 +12,8 @@
 # host     the conference it was held together with that year (none = held on its own)
 # Made by tools/import_items.py from data/sources/editions.tsv.
 
-- {n: 1, year: 2006, dates: "April 3, 2006", place: "Vancouver, Canada", web: "http://www.controlofsystems.org/febid2006", program: "", checked: false, host: noms}   # 1st Feedback Computing
-- {n: 2, year: 2007, dates: "May 25, 2007", place: "Munich, Germany", web: "http://www.controlofsystems.org/febid2007", program: "", checked: false, host: im}   # 2nd Feedback Computing
+- {n: 1, year: 2006, dates: "April 3, 2006", place: "Vancouver, Canada", web: "http://www.controlofsystems.org/febid2006", program: "feedback2006.txt", checked: true, host: noms}   # 1st Feedback Computing
+- {n: 2, year: 2007, dates: "May 25, 2007", place: "Munich, Germany", web: "http://www.controlofsystems.org/febid2007", program: "feedback2007.txt", checked: true, host: im}   # 2nd Feedback Computing
 - {n: 3, year: 2008, dates: "June 6, 2008", place: "Annapolis, MD, USA", web: "http://www.controlofsystems.org/febid2008/program.htm", program: "feedback2008.txt", checked: true, host: sigmetrics}   # 3rd Feedback Computing
 - {n: 4, year: 2009, dates: "April 16, 2009", place: "San Francisco, CA, USA", web: "http://www.controlofsystems.org/febid2009", program: "", checked: false, host: cpsweek}   # 4th Feedback Computing
 - {n: 5, year: 2010, dates: "April 13, 2010", place: "Paris, France", web: "https://doi.org/10.1145/1791204", program: "feedback2010.txt", checked: true, host: eurosys}   # 5th Feedback Computing
@@ -22,5 +22,5 @@
 - {n: 8, year: 2013, dates: "June 25, 2013", place: "San Jose, CA, USA", web: "https://www.usenix.org/conference/feedbackcomputing13", program: "feedback2013.txt", checked: true, host: icac}   # 8th Feedback Computing
 - {n: 9, year: 2014, dates: "June 17, 2014", place: "Philadelphia, PA, USA", web: "https://www.usenix.org/conference/feedbackcomputing14", program: "feedback2014.txt", checked: true, host: icac}   # 9th Feedback Computing
 - {n: 10, year: 2015, dates: "April 13, 2015", place: "Seattle, WA, USA", web: "", program: "", checked: false, host: cpsweek}   # 10th Feedback Computing
-- {n: 11, year: 2016, dates: "July 19, 2016", place: "Würzburg, Germany", web: "https://web.cse.ohio-state.edu/~stewart.962/feedbackcomputing16/", program: "", checked: false, host: icac}   # 11th Feedback Computing
+- {n: 11, year: 2016, dates: "July 19, 2016", place: "Würzburg, Germany", web: "https://web.cse.ohio-state.edu/~stewart.962/feedbackcomputing16/", program: "feedback2016.txt", checked: true, host: icac}   # 11th Feedback Computing
 - {n: 12, year: 2017, dates: "July 17-21, 2017", place: "Columbus, OH, USA", web: "https://ieeexplore.ieee.org/xpl/conhome/8004094/proceeding", program: "", checked: false, host: icac}   # 12th Feedback Computing

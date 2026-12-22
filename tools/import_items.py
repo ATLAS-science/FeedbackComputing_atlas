@@ -32,7 +32,7 @@ HOSTS = {"icac": "ACSOS (ICAC) (IEEE International Conference on Autonomic Compu
          "eurosys": "EuroSys (European Conference on Computer Systems)"}
 SHOW = {"icac": "ACSOS (ICAC)", "im": "IM", "noms": "NOMS", "sigmetrics": "SIGMETRICS", "cpsweek": "CPS Week", "eurosys": "EuroSys"}
 ROLE = re.compile(r"\s*\[([a-z ]+)\]$")
-PREFIX = {"paper": "", "keynote": "@keynote ", "invited": "@invited ", "panel": "@panel ", "talk": "@talk ", "session": "@session "}
+PREFIX = {"paper": "", "keynote": "@keynote ", "invited": "@invited ", "panel": "@panel ", "talk": "@talk ", "poster": "@poster ", "session": "@session "}
 
 
 def code(pid):

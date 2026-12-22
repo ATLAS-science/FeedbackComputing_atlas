@@ -1,0 +1,16 @@
+# Feedback Computing 2006 (1st Feedback Computing), held with NOMS 2006
+# source: https://web.archive.org/web/2007/http://www.controlofsystems.org/febid2006/program.html (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+@keynote Robust yet Fragile: Intrinsic Tradeoffs in Layered Architectures | John Doyle {John Doyle Dblpdxjohndoyle}
+@session Wide Area Distributed Systems | Jerry Rolia {Jerry Rolia Dblprxjerryrolia}
+Dynamic Adaptation of Temporal Event Correlation Rules | Rean Griffith {Rean Griffith Dblpdcxgajb}; Gail Kaiser {Gail Kaiser Dblpkxgailekaiser}; Joseph Hellerstein {Joseph L. Hellerstein Dblpdcxcefj}; Yixin Diao {Yixin Diao Dblpeixghbj}
+Parameterizing PI Congestion Controllers | Ahmad Al-Hammouri
+Verification of Orbitally Self-Stabilizing Distributed Algorithms using Lyapunov Functions and Poincaré Maps | Abhishek Dhama {Abhishek Dhama Dblpdfxdgie}; Jens Oehlerking; Oliver Theel {Oliver Theel Dblptxoliveretheel}
+Control of Large Scale Computing Systems | Yixin Diao {Yixin Diao Dblpeixghbj}; Joseph Hellerstein {Joseph L. Hellerstein Dblpdcxcefj}; Sujay Parekh {Sujay Parekh Dblphixfeba}
+@session Servers & Clusters | Ying Lu {Ying Lu Dblpcaxgghj}
+A Control Theory Perspective on Configuration Management and cfengine | Mark Burgess {Mark Burgess Dblpccxfdjf}
+Feedback Based Real-Time Fault Tolerance - Issues and Possible Solutions | Xue Liu {Xue Liu Dblplxxueliu}; Hui Ding; Kihwal Lee {Kihwal Lee Dblpjixfbb}; Lui Sha {Lui Sha Dblpghxfcic}; Marco Caccamo {Marco Caccamo Dblpigxefa}
+Regulating Workload in J2EE Application Servers | Wei Xu; Zhangxi Tan {Zhangxi Tan Dblpdjxfedh}
+Online Feedback-Based Estimation of Dynamic Page Service Time | Kaushik Veeraraghavan {Kaushik Veeraraghavan Dblpfcxbijg}; Ashwini Kumar {Ashwini Kumar Dblpagxejjj}; Benjamin Wester {Benjamin Wester Dblpdexhjde}; Kang G. Shin {Kang G. Shin Dblpsxkanggshin}
+@invited Conclusions from the European Roadmap on Control of Computing Systems | Karl-Erik Årzén {Karl-Erik Årzén Dblpgbxgafg}; Anders Robertsson {Anders Robertsson Dblpgjxcceh}; Dan Henriksson {Dan Henriksson Dblpigxccdi}; Mikael Johansson {Mikael Johansson Dblpfdxhgeyb}; Håkan Hjalmarsson {Håkan Hjalmarsson Dblpghxef}; Karl Henrik Johansson {Karl Henrik Johansson Dblpibxddcd}
+@panel Top Three Challenges in Control of Networks and Systems | Tarek F. Abdelzaher {Tarek F. Abdelzaher Dblpaxtarekfabdelzaher}; John Doyle {John Doyle Dblpdxjohndoyle}; Mark Burgess {Mark Burgess Dblpccxfdjf}; Sujay Parekh {Sujay Parekh Dblphixfeba}; Magnus Karlsson

@@ -38,7 +38,7 @@ current build are in [`data/stats.json`](data/stats.json).
   part of a book shared with other workshops (found by the pages of the book's table of contents).
 - **Talks** (keynotes, tutorials, panels) and some papers come from the programme pages of
   the workshop and of its host. They are shown with a label and counted apart from the papers.
-- **Not complete yet**: the papers of 2006, 2007, 2009, 2015, 2016 and 2017, most papers of 2012 (only one is known), and some sessions and session chairs.
+- **Not complete yet**: the papers of 2009, 2015 and 2017, most papers of 2012 (only one is known), and some sessions and session chairs.
 
 ## Files
 

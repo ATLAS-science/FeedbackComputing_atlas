@@ -1,0 +1,14 @@
+# Feedback Computing 2016 (11th Feedback Computing), held with ACSOS (ICAC) 2016
+# source: https://web.archive.org/web/2017/https://web.cse.ohio-state.edu/~stewart.962/feedbackcomputing16/program.html (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+@session Feed the Cyborg | 
+@invited A Control-Theoretic Approach for Dynamic Adaptive Video Streaming over HTTP | Bruno Sinopoli {Bruno Sinopoli Dblpfdxccja}
+Model Predictive Prior Reinforcement Learning for a Heat Pump Thermostat | K. Peng; Clayton T. Morrison {Clayton T. Morrison Dblpiexdgjj}
+Detecting and Isolating Attacks of Deception in Networked Control Systems | Kiriakos Kiriakidis {Kiriakos Kiriakidis Dblpcexcbdi}; Tracie Severson {Tracie Severson Dblpbigxbcda}; Brian Connett {Brian Connett Dblpbigxbcgj}
+@session Feedback-Driven Analytics | 
+@invited Modeling and Control of Online Advertising | Niklas Karlsson {Niklas Karlsson Dblpjhxedbi}
+Modeling and Performance management of a Virtualized Web-server | D. Singh; S. Krishna; Ramkrishna Pasumarthy {Ramkrishna Pasumarthy Dblpeaxjbie}
+@session Can the Cloud Accept Feedback? Gracefully? | 
+@invited Optimal Feedback Control of Computing Systems under Uncertainty | Mark S. Squillante {Mark S. Squillante Dblpghxdigf}
+Multi-Resource Scheduling with Consideration of Differential Services in Multi-Tenant Sharing | S. Zhang; Jianguo Yao {Jianguo Yao Dblpdexgdfgyb}
+Adaptive Optimal Control of MapReduce Performance, Availability and Costs | Sophie Cerf {Sophie Cerf Dblpbjcxcjhf}; Mihaly Berekmeri {Mihaly Berekmeri Dblpbicxdgci}; Bogdan Robu {Bogdan Robu Dblphexibde}; Nicolas Marchand {Nicolas Marchand Dblpdjxeghe}; Sara Bouchenak {Sara Bouchenak Dblpjbxcieg}
