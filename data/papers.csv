@@ -1,108 +1,108 @@
-edition,year,kind,title,people,session,programme
-1,2006,keynote,Robust yet Fragile: Intrinsic Tradeoffs in Layered Architectures,John Doyle,,feedback2006.txt
-1,2006,session,Wide Area Distributed Systems,Jerry Rolia,,feedback2006.txt
-1,2006,paper,Dynamic Adaptation of Temporal Event Correlation Rules,Rean Griffith; Gail Kaiser; Joseph L. Hellerstein; Yixin Diao,Wide Area Distributed Systems,feedback2006.txt
-1,2006,paper,Parameterizing PI Congestion Controllers,Ahmad Al-Hammouri,Wide Area Distributed Systems,feedback2006.txt
-1,2006,paper,Verification of Orbitally Self-Stabilizing Distributed Algorithms using Lyapunov Functions and Poincaré Maps,Abhishek Dhama; Jens Oehlerking; Oliver Theel,Wide Area Distributed Systems,feedback2006.txt
-1,2006,paper,Control of Large Scale Computing Systems,Yixin Diao; Joseph L. Hellerstein; Sujay Parekh,Wide Area Distributed Systems,feedback2006.txt
-1,2006,session,Servers & Clusters,Ying Lu,,feedback2006.txt
-1,2006,paper,A Control Theory Perspective on Configuration Management and cfengine,Mark Burgess,Servers & Clusters,feedback2006.txt
-1,2006,paper,Feedback Based Real-Time Fault Tolerance - Issues and Possible Solutions,Xue Liu; Hui Ding; Kihwal Lee; Lui Sha; Marco Caccamo,Servers & Clusters,feedback2006.txt
-1,2006,paper,Regulating Workload in J2EE Application Servers,Wei Xu; Zhangxi Tan,Servers & Clusters,feedback2006.txt
-1,2006,paper,Online Feedback-Based Estimation of Dynamic Page Service Time,Kaushik Veeraraghavan; Ashwini Kumar; Benjamin Wester; Kang G. Shin,Servers & Clusters,feedback2006.txt
-1,2006,invited,Conclusions from the European Roadmap on Control of Computing Systems,Karl-Erik Årzén; Anders Robertsson; Dan Henriksson; Mikael Johansson; Håkan Hjalmarsson; Karl Henrik Johansson,Servers & Clusters,feedback2006.txt
-1,2006,panel,Top Three Challenges in Control of Networks and Systems,Tarek F. Abdelzaher; John Doyle; Mark Burgess; Sujay Parekh; Magnus Karlsson,Servers & Clusters,feedback2006.txt
-2,2007,keynote,Sensor Network Control Challenges,Tarek F. Abdelzaher,,feedback2007.txt
-2,2007,session,Virtualized Platforms,Qian Wang,,feedback2007.txt
-2,2007,paper,AutoParam: Automated Control of Application-Level Performance in Virtualized Server Environments,Zhikui Wang; Xue Liu; Alex Zhang; Christopher Stewart; Xiaoyun Zhu; Terence Kelly,Virtualized Platforms,feedback2007.txt
-2,2007,paper,DPS: A Distributed Proportional-Share Scheduler in Computing Clusters,Chang-Hao Tsai; Kang G. Shin,Virtualized Platforms,feedback2007.txt
-2,2007,paper,Adaptation of CCM Applications Based on Lightweight OS Virtualization,Jacek Cala; Lukasz Kubica; Wojciech Wisniowski; Krzysztof Zieliński,Virtualized Platforms,feedback2007.txt
-2,2007,paper,Nice Resource Reservations in Linux,Martin Ohlin; Martin Kjær,Virtualized Platforms,feedback2007.txt
-2,2007,session,Server Performance Control,Anton Cervin,,feedback2007.txt
-2,2007,paper,An LPV Approach to Performance Control of Web Servers Under Self-Similar Workloads,Wubi Qin; Qian Wang; Anand Sivasubramaniam,Server Performance Control,feedback2007.txt
-2,2007,paper,SISO PIDF Controller in an Energy-efficient Multi-tier Web Server Cluster for E-commerce,Luciano Bertini; Julius Leite; Daniel Mossé,Server Performance Control,feedback2007.txt
-2,2007,paper,Toward Adaptive Control of QoS-Importance Decoupled Real-Time Systems,Mehdi Amirijoo; Per Brännström; Jörgen Hansson; Svante Gunnarsson; Sang Son,Server Performance Control,feedback2007.txt
-2,2007,session,Networks and Beyond,Xiaoyun Zhu,,feedback2007.txt
-2,2007,paper,Design of Lyapunov based controllers as TCP AQM,Yann Labit; Yassine Ariba; Frédéric Gouaisbaut,Networks and Beyond,feedback2007.txt
-2,2007,paper,Control Computing Systems as Queueing Systems: The Case of Optimal Dropping Strategy for Internet Routers,Xue Liu; Wenbo He,Networks and Beyond,feedback2007.txt
-2,2007,paper,Control Theory for Service Systems,Yixin Diao,Networks and Beyond,feedback2007.txt
-2,2007,poster,Dynamic Rate Adaptation: A Method to Improve Operational Flexibility in Distributed Control Systems,A. Antunes; Paulo Pedreiras; Luís Almeida; A. Mota,Networks and Beyond,feedback2007.txt
-2,2007,poster,A Preliminary Approach to Feedback Control of Server-Based Real-Time Systems,Manel Velasco; Pau Martí,Networks and Beyond,feedback2007.txt
-2,2007,poster,Topics on Event-Based Control and Response-Time Control of Server Systems,Anton Cervin; Karl-Erik Årzén; Anders Robertsson; Martin Kjær; Maria Kihl,Networks and Beyond,feedback2007.txt
-2,2007,panel,Control in Computing Systems - the Next Frontier,Anders Robertsson; Tarek F. Abdelzaher; Anton Cervin; Maheswaran Surendra; Xiaoyun Zhu,Networks and Beyond,feedback2007.txt
-3,2008,keynote,Cyber-physical Systems Research Challenges,Jeannette M. Wing,,feedback2008.txt
-3,2008,session,Control Methodologies and Tools,Yann Labit,,feedback2008.txt
-3,2008,paper,Simplified Control for Complex IT Systems Using Dimension Reduction,Xue Liu; Xiaoyun Zhu; Jianguo Yao; Zhikui Wang; Sharad Singhal,Control Methodologies and Tools,feedback2008.txt
-3,2008,paper,A model integrated framework for designing self-managing computing systems,Jia Bai; Sherif Abdelwahed,Control Methodologies and Tools,feedback2008.txt
-3,2008,paper,Frequency-Domain Reliability Analysis and Modeling of Networked Control Systems,Long Zheng; Xue Liu,Control Methodologies and Tools,feedback2008.txt
-3,2008,paper,Towards Fault-Adaptive Control of Enterprise Computing Systems - A Position Paper,Dara Kusic; Nagarajan Kandasamy; Sherif Abdelwahed; Geoff Jiang,Control Methodologies and Tools,feedback2008.txt
-3,2008,session,Resource and Power Management,Sherif Abdelwahed,,feedback2008.txt
-3,2008,paper,Optimizing Concurrency Levels in the .NET ThreadPool: A Case Study of Controller Design and Implementation,Joseph L. Hellerstein; Vance Morrison; Eric Eilebrecht,Resource and Power Management,feedback2008.txt
-3,2008,paper,Applying Kalman Filters to Dynamic Resource Provisioning of Virtualized Server Applications,Evangelia Kalyvianaki; Themistoklis Charalambous; Steven Hand,Resource and Power Management,feedback2008.txt
-3,2008,paper,Feedback Control Algorithms for Power Management of Servers,Zhikui Wang; Xiaoyun Zhu; Cliff McCarthy; Parthasarathy Ranganathan; Vanish Talwar,Resource and Power Management,feedback2008.txt
-3,2008,session,Control of Sensors and Networks,Zhikui Wang,,feedback2008.txt
-3,2008,paper,Estimating Sensor Lifetime using an Event Based Control Strategy,Agostino Capponi; Ling Shi; Concetta Pilotto; Richard M. Murray,Control of Sensors and Networks,feedback2008.txt
-3,2008,paper,Sensor Network Lifetime Maximization Via Sensor Trees Construction and Scheduling,Ling Shi; Agostino Capponi; Karl Henrik Johansson; Richard M. Murray,Control of Sensors and Networks,feedback2008.txt
-3,2008,paper,Network Anomaly Estimation for TCP/AQM Networks using an Observer,Yann Labit; Frédéric Gouaisbaut; Yassine Ariba,Control of Sensors and Networks,feedback2008.txt
-3,2008,panel,Real-world considerations for Using Formal Techniques for Feedback Control in Computing and Network Systems,Joseph L. Hellerstein (moderator),Control of Sensors and Networks,feedback2008.txt
-5,2010,paper,"Opportunities and challenges to unify workload, power, and cooling management in data centers",Zhikui Wang; Niraj Tolia; Cullen E. Bash,,feedback2010.txt
-5,2010,paper,Automated control of Internet services,Jean Arnaud,,feedback2010.txt
-5,2010,paper,Control strategies for H.264 video decoding under resources constraints,Anne-Marie Alt; Daniel Simon,,feedback2010.txt
-5,2010,paper,QoS-oriented control of server systems,Luc Malrait,,feedback2010.txt
-5,2010,paper,Why feedback implementations fail: the importance of systematic testing,Joseph L. Hellerstein,,feedback2010.txt
-5,2010,paper,Automated control for SLA-aware elastic clouds,Sara Bouchenak,,feedback2010.txt
-5,2010,paper,A language approach to discrete control in computing,Éric Rutten,,feedback2010.txt
-6,2011,keynote,Performance Management of Enterprise Applications: Are We There Yet?,Ludmila Cherkasova,,feedback2011.txt
-6,2011,talk,Tutorial: Application of Predictive Control Techniques for Management of Enterprise Computer Systems,Sherif Abdelwahed; Nagarajan Kandasamy,,feedback2011.txt
-6,2011,paper,Adaptive Polling in VMware vCloud Director with Feedback Control,John Liang; Xiaoyun Zhu; Rajit Kambo,,feedback2011.txt
-6,2011,paper,Performance Measurements and Modeling of Database Servers,Maria Kihl; Gustav Cedersjö; Anders Robertsson; Bertil Aspernäs,,feedback2011.txt
-6,2011,paper,Multi-step Ahead Response Time Prediction for Single Server Queuing Systems,Payam Amani; Maria Kihl; Anders Robertsson,,feedback2011.txt
-6,2011,paper,Control-theoretical CPU Allocation: Design and Implementation with Feedback Control,Martina Maggio; Henry Hoffmann; Anant Agarwal; Alberto Leva,,feedback2011.txt
-6,2011,paper,SIP Overload Control: A Feedback Control Approach,Luca De Cicco; Saverio Mascolo,,feedback2011.txt
-6,2011,paper,Adaptive Virtual Resource Management with Fuzzy Model Predictive Control,Lixi Wang; Ming Zhao; Jing Xu; José A. B. Fortes,,feedback2011.txt
-6,2011,paper,Case Studies in Discrete Control for Autonomic System Administration,Fabienne Boyer; Noël De Palma; Gwenaël Delaval; Olivier Gruber; Éric Rutten,,feedback2011.txt
-7,2012,keynote,Keynote,Jeffrey O. Kephart,,feedback2012.txt
-7,2012,paper,Towards a Passivity Framework for Power Control and Response Time Management in Cloud Computing,Michael D. Lemmon,,feedback2012.txt
-8,2013,keynote,Research Challenges in Feedback Computing: An Interdisciplinary Agenda,Tarek F. Abdelzaher,,feedback2013.txt
-8,2013,session,Cloud Computing,Martina Maggio,,feedback2013.txt
-8,2013,paper,Modeling Mobile Cloud Computing Using Greenmetrics,Jong Hoon Ahnn; Miodrag Potkonjak,Cloud Computing,feedback2013.txt
-8,2013,paper,On the Stability of a Market-Oriented Cloud Computing Model with Time-Varying Workloads,José-Marcio Luna; Chaouki T. Abdallah; Gregory L. Heileman,Cloud Computing,feedback2013.txt
-8,2013,paper,Online Resource Management for Data Center with Energy Capping,A. Hasan Mahmud; Shaolei Ren,Cloud Computing,feedback2013.txt
-8,2013,session,Resource Control,Éric Rutten,,feedback2013.txt
-8,2013,paper,Adaptive Control of Apache Web Server,Erik Reed; Abe Ishihara; Ole J. Mengshoel,Resource Control,feedback2013.txt
-8,2013,paper,Two-level Throughput and Latency IO Control for Parallel File Systems,Yiqi Xu; Ming Zhao,Resource Control,feedback2013.txt
-8,2013,paper,Towards Model-based Management of Database Fragmentation,Asim Ali; Rui Jia; Abdelkarim Erradi; Sherif Abdelwahed; Rachid Hadjidj,Resource Control,feedback2013.txt
-8,2013,session,Challenge Papers,Ole J. Mengshoel,,feedback2013.txt
-8,2013,paper,Cyber Physical System Challenges for Human-in-the-Loop Control,Sirajum Munir; John A. Stankovic; Chieh-Jan Mike Liang; Shan Lin,Challenge Papers,feedback2013.txt
-8,2013,paper,Mobile Computing: Challenges and Opportunities for Autonomy and Feedback,Ole J. Mengshoel; Bob Iannucci; Abe Ishihara,Challenge Papers,feedback2013.txt
-8,2013,paper,The Challenge of Cloud Control,Maria Kihl; Erik Elmroth; Johan Tordsson; Karl-Erik Årzén; Anders Robertsson,Challenge Papers,feedback2013.txt
-8,2013,session,Systems and Tools,Zhikui Wang,,feedback2013.txt
-8,2013,paper,A Control Theoretic Approach to Analyzing Peer-to-Peer Searching,Gang Ding,Systems and Tools,feedback2013.txt
-8,2013,paper,Discrete Control for the Internet of Things and Smart Environments,Mengxuan Zhao; Gilles Privat; Éric Rutten; Hassane Alla,Systems and Tools,feedback2013.txt
-8,2013,paper,ARPE: A Tool To Build Equation Models of Computing Systems,Martina Maggio; Henry Hoffmann,Systems and Tools,feedback2013.txt
-9,2014,session,Keynote,Bhuvan Urgaonkar,,feedback2014.txt
-9,2014,keynote,Resource Allocation and Networking in Clouds and Data Centers,R. Srikant,Keynote,feedback2014.txt
-9,2014,session,Storage,Jie Liu,,feedback2014.txt
-9,2014,paper,Feedback Computing in Leadership Compute Systems,Raghul Gunasekaran; Youngjae Kim,Storage,feedback2014.txt
-9,2014,paper,Group-based Energy Adaptation for Storage Systems,Muthukumar Murugan; Krishna Kant; Ajaykrishna Raghavan; David H. C. Du,Storage,feedback2014.txt
-9,2014,paper,Load Balancing of Heterogeneous Workloads in Memcached Clusters,Wei Zhang; Jinho Hwang; Timothy Wood; K. K. Ramakrishnan; H. Howie Huang,Storage,feedback2014.txt
-9,2014,session,Energy,Christopher Stewart,,feedback2014.txt
-9,2014,paper,Energy Efficient Soft Real-Time Computing through Cross-Layer Predictive Control,Guangyi Cao; Arun Ravindran,Energy,feedback2014.txt
-9,2014,paper,A Bidding Game for Generators in the Presence of Flexible Demand,Jayaram Raghuram; George Kesidis; Christopher Griffin; Karl N. Levitt; David J. Miller; Jeff Rowe; Anna Scaglione,Energy,feedback2014.txt
-9,2014,paper,E-cubed: End-to-End Energy Management of Virtual Desktop Infrastructure with Guaranteed Performance,Xing Fu; Tariq Magdon-Ismail; Vikram Makhija; Rishi Bidarkar; Anne M. Holler,Energy,feedback2014.txt
-9,2014,paper,Demand Response of Data Centers: A Real-time Pricing Game Between Utilities in Smart Grid,Nguyen Hoang Tran; Shaolei Ren; Zhu Han; Sungman Jang; Seung Il Moon; Choong Seon Hong,Energy,feedback2014.txt
-9,2014,session,Potpourri,Timothy Wood,,feedback2014.txt
-9,2014,paper,A Model-based Approach to Self-Protection in SCADA Systems,Qian Chen; Sherif Abdelwahed,Potpourri,feedback2014.txt
-9,2014,paper,Utility-Based Control Feedback in a Digital Library Search Engine: Cases in CiteSeerX,Jian Wu; Alexander Ororbia; Kyle Williams; Madian Khabsa; Zhaohui Wu; C. Lee Giles,Potpourri,feedback2014.txt
-9,2014,paper,From the Outside Looking In: Probing Web APIs to Build Detailed Workload Profiles,Nan Deng; Zichen Xu; Christopher Stewart; Xiaorui Wang,Potpourri,feedback2014.txt
-11,2016,session,Feed the Cyborg,,,feedback2016.txt
-11,2016,invited,A Control-Theoretic Approach for Dynamic Adaptive Video Streaming over HTTP,Bruno Sinopoli,Feed the Cyborg,feedback2016.txt
-11,2016,paper,Model Predictive Prior Reinforcement Learning for a Heat Pump Thermostat,K. Peng; Clayton T. Morrison,Feed the Cyborg,feedback2016.txt
-11,2016,paper,Detecting and Isolating Attacks of Deception in Networked Control Systems,Kiriakos Kiriakidis; Tracie Severson; Brian Connett,Feed the Cyborg,feedback2016.txt
-11,2016,session,Feedback-Driven Analytics,,,feedback2016.txt
-11,2016,invited,Modeling and Control of Online Advertising,Niklas Karlsson,Feedback-Driven Analytics,feedback2016.txt
-11,2016,paper,Modeling and Performance management of a Virtualized Web-server,D. Singh; S. Krishna; Ramkrishna Pasumarthy,Feedback-Driven Analytics,feedback2016.txt
-11,2016,session,Can the Cloud Accept Feedback? Gracefully?,,,feedback2016.txt
-11,2016,invited,Optimal Feedback Control of Computing Systems under Uncertainty,Mark S. Squillante,Can the Cloud Accept Feedback? Gracefully?,feedback2016.txt
-11,2016,paper,Multi-Resource Scheduling with Consideration of Differential Services in Multi-Tenant Sharing,S. Zhang; Jianguo Yao,Can the Cloud Accept Feedback? Gracefully?,feedback2016.txt
-11,2016,paper,"Adaptive Optimal Control of MapReduce Performance, Availability and Costs",Sophie Cerf; Mihaly Berekmeri; Bogdan Robu; Nicolas Marchand; Sara Bouchenak,Can the Cloud Accept Feedback? Gracefully?,feedback2016.txt
+edition,year,kind,title,people,session,track,programme
+1,2006,keynote,Robust yet Fragile: Intrinsic Tradeoffs in Layered Architectures,John Doyle,,,feedback2006.txt
+1,2006,session,Wide Area Distributed Systems,Jerry Rolia,,,feedback2006.txt
+1,2006,paper,Dynamic Adaptation of Temporal Event Correlation Rules,Rean Griffith; Gail Kaiser; Joseph L. Hellerstein; Yixin Diao,Wide Area Distributed Systems,,feedback2006.txt
+1,2006,paper,Parameterizing PI Congestion Controllers,Ahmad Al-Hammouri,Wide Area Distributed Systems,,feedback2006.txt
+1,2006,paper,Verification of Orbitally Self-Stabilizing Distributed Algorithms using Lyapunov Functions and Poincaré Maps,Abhishek Dhama; Jens Oehlerking; Oliver Theel,Wide Area Distributed Systems,,feedback2006.txt
+1,2006,paper,Control of Large Scale Computing Systems,Yixin Diao; Joseph L. Hellerstein; Sujay Parekh,Wide Area Distributed Systems,,feedback2006.txt
+1,2006,session,Servers & Clusters,Ying Lu,,,feedback2006.txt
+1,2006,paper,A Control Theory Perspective on Configuration Management and cfengine,Mark Burgess,Servers & Clusters,,feedback2006.txt
+1,2006,paper,Feedback Based Real-Time Fault Tolerance - Issues and Possible Solutions,Xue Liu; Hui Ding; Kihwal Lee; Lui Sha; Marco Caccamo,Servers & Clusters,,feedback2006.txt
+1,2006,paper,Regulating Workload in J2EE Application Servers,Wei Xu; Zhangxi Tan,Servers & Clusters,,feedback2006.txt
+1,2006,paper,Online Feedback-Based Estimation of Dynamic Page Service Time,Kaushik Veeraraghavan; Ashwini Kumar; Benjamin Wester; Kang G. Shin,Servers & Clusters,,feedback2006.txt
+1,2006,invited,Conclusions from the European Roadmap on Control of Computing Systems,Karl-Erik Årzén; Anders Robertsson; Dan Henriksson; Mikael Johansson; Håkan Hjalmarsson; Karl Henrik Johansson,Servers & Clusters,,feedback2006.txt
+1,2006,panel,Top Three Challenges in Control of Networks and Systems,Tarek F. Abdelzaher; John Doyle; Mark Burgess; Sujay Parekh; Magnus Karlsson,Servers & Clusters,,feedback2006.txt
+2,2007,keynote,Sensor Network Control Challenges,Tarek F. Abdelzaher,,,feedback2007.txt
+2,2007,session,Virtualized Platforms,Qian Wang,,,feedback2007.txt
+2,2007,paper,AutoParam: Automated Control of Application-Level Performance in Virtualized Server Environments,Zhikui Wang; Xue Liu; Alex Zhang; Christopher Stewart; Xiaoyun Zhu; Terence Kelly,Virtualized Platforms,,feedback2007.txt
+2,2007,paper,DPS: A Distributed Proportional-Share Scheduler in Computing Clusters,Chang-Hao Tsai; Kang G. Shin,Virtualized Platforms,,feedback2007.txt
+2,2007,paper,Adaptation of CCM Applications Based on Lightweight OS Virtualization,Jacek Cala; Lukasz Kubica; Wojciech Wisniowski; Krzysztof Zieliński,Virtualized Platforms,,feedback2007.txt
+2,2007,paper,Nice Resource Reservations in Linux,Martin Ohlin; Martin Kjær,Virtualized Platforms,,feedback2007.txt
+2,2007,session,Server Performance Control,Anton Cervin,,,feedback2007.txt
+2,2007,paper,An LPV Approach to Performance Control of Web Servers Under Self-Similar Workloads,Wubi Qin; Qian Wang; Anand Sivasubramaniam,Server Performance Control,,feedback2007.txt
+2,2007,paper,SISO PIDF Controller in an Energy-efficient Multi-tier Web Server Cluster for E-commerce,Luciano Bertini; Julius Leite; Daniel Mossé,Server Performance Control,,feedback2007.txt
+2,2007,paper,Toward Adaptive Control of QoS-Importance Decoupled Real-Time Systems,Mehdi Amirijoo; Per Brännström; Jörgen Hansson; Svante Gunnarsson; Sang Son,Server Performance Control,,feedback2007.txt
+2,2007,session,Networks and Beyond,Xiaoyun Zhu,,,feedback2007.txt
+2,2007,paper,Design of Lyapunov based controllers as TCP AQM,Yann Labit; Yassine Ariba; Frédéric Gouaisbaut,Networks and Beyond,,feedback2007.txt
+2,2007,paper,Control Computing Systems as Queueing Systems: The Case of Optimal Dropping Strategy for Internet Routers,Xue Liu; Wenbo He,Networks and Beyond,,feedback2007.txt
+2,2007,paper,Control Theory for Service Systems,Yixin Diao,Networks and Beyond,,feedback2007.txt
+2,2007,poster,Dynamic Rate Adaptation: A Method to Improve Operational Flexibility in Distributed Control Systems,A. Antunes; Paulo Pedreiras; Luís Almeida; A. Mota,Networks and Beyond,,feedback2007.txt
+2,2007,poster,A Preliminary Approach to Feedback Control of Server-Based Real-Time Systems,Manel Velasco; Pau Martí,Networks and Beyond,,feedback2007.txt
+2,2007,poster,Topics on Event-Based Control and Response-Time Control of Server Systems,Anton Cervin; Karl-Erik Årzén; Anders Robertsson; Martin Kjær; Maria Kihl,Networks and Beyond,,feedback2007.txt
+2,2007,panel,Control in Computing Systems - the Next Frontier,Anders Robertsson; Tarek F. Abdelzaher; Anton Cervin; Maheswaran Surendra; Xiaoyun Zhu,Networks and Beyond,,feedback2007.txt
+3,2008,keynote,Cyber-physical Systems Research Challenges,Jeannette M. Wing,,,feedback2008.txt
+3,2008,session,Control Methodologies and Tools,Yann Labit,,,feedback2008.txt
+3,2008,paper,Simplified Control for Complex IT Systems Using Dimension Reduction,Xue Liu; Xiaoyun Zhu; Jianguo Yao; Zhikui Wang; Sharad Singhal,Control Methodologies and Tools,,feedback2008.txt
+3,2008,paper,A model integrated framework for designing self-managing computing systems,Jia Bai; Sherif Abdelwahed,Control Methodologies and Tools,,feedback2008.txt
+3,2008,paper,Frequency-Domain Reliability Analysis and Modeling of Networked Control Systems,Long Zheng; Xue Liu,Control Methodologies and Tools,,feedback2008.txt
+3,2008,paper,Towards Fault-Adaptive Control of Enterprise Computing Systems - A Position Paper,Dara Kusic; Nagarajan Kandasamy; Sherif Abdelwahed; Geoff Jiang,Control Methodologies and Tools,,feedback2008.txt
+3,2008,session,Resource and Power Management,Sherif Abdelwahed,,,feedback2008.txt
+3,2008,paper,Optimizing Concurrency Levels in the .NET ThreadPool: A Case Study of Controller Design and Implementation,Joseph L. Hellerstein; Vance Morrison; Eric Eilebrecht,Resource and Power Management,,feedback2008.txt
+3,2008,paper,Applying Kalman Filters to Dynamic Resource Provisioning of Virtualized Server Applications,Evangelia Kalyvianaki; Themistoklis Charalambous; Steven Hand,Resource and Power Management,,feedback2008.txt
+3,2008,paper,Feedback Control Algorithms for Power Management of Servers,Zhikui Wang; Xiaoyun Zhu; Cliff McCarthy; Parthasarathy Ranganathan; Vanish Talwar,Resource and Power Management,,feedback2008.txt
+3,2008,session,Control of Sensors and Networks,Zhikui Wang,,,feedback2008.txt
+3,2008,paper,Estimating Sensor Lifetime using an Event Based Control Strategy,Agostino Capponi; Ling Shi; Concetta Pilotto; Richard M. Murray,Control of Sensors and Networks,,feedback2008.txt
+3,2008,paper,Sensor Network Lifetime Maximization Via Sensor Trees Construction and Scheduling,Ling Shi; Agostino Capponi; Karl Henrik Johansson; Richard M. Murray,Control of Sensors and Networks,,feedback2008.txt
+3,2008,paper,Network Anomaly Estimation for TCP/AQM Networks using an Observer,Yann Labit; Frédéric Gouaisbaut; Yassine Ariba,Control of Sensors and Networks,,feedback2008.txt
+3,2008,panel,Real-world considerations for Using Formal Techniques for Feedback Control in Computing and Network Systems,Joseph L. Hellerstein (moderator),Control of Sensors and Networks,,feedback2008.txt
+5,2010,paper,"Opportunities and challenges to unify workload, power, and cooling management in data centers",Zhikui Wang; Niraj Tolia; Cullen E. Bash,,,feedback2010.txt
+5,2010,paper,Automated control of Internet services,Jean Arnaud,,,feedback2010.txt
+5,2010,paper,Control strategies for H.264 video decoding under resources constraints,Anne-Marie Alt; Daniel Simon,,,feedback2010.txt
+5,2010,paper,QoS-oriented control of server systems,Luc Malrait,,,feedback2010.txt
+5,2010,paper,Why feedback implementations fail: the importance of systematic testing,Joseph L. Hellerstein,,,feedback2010.txt
+5,2010,paper,Automated control for SLA-aware elastic clouds,Sara Bouchenak,,,feedback2010.txt
+5,2010,paper,A language approach to discrete control in computing,Éric Rutten,,,feedback2010.txt
+6,2011,keynote,Performance Management of Enterprise Applications: Are We There Yet?,Ludmila Cherkasova,,,feedback2011.txt
+6,2011,talk,Tutorial: Application of Predictive Control Techniques for Management of Enterprise Computer Systems,Sherif Abdelwahed; Nagarajan Kandasamy,,,feedback2011.txt
+6,2011,paper,Adaptive Polling in VMware vCloud Director with Feedback Control,John Liang; Xiaoyun Zhu; Rajit Kambo,,,feedback2011.txt
+6,2011,paper,Performance Measurements and Modeling of Database Servers,Maria Kihl; Gustav Cedersjö; Anders Robertsson; Bertil Aspernäs,,,feedback2011.txt
+6,2011,paper,Multi-step Ahead Response Time Prediction for Single Server Queuing Systems,Payam Amani; Maria Kihl; Anders Robertsson,,,feedback2011.txt
+6,2011,paper,Control-theoretical CPU Allocation: Design and Implementation with Feedback Control,Martina Maggio; Henry Hoffmann; Anant Agarwal; Alberto Leva,,,feedback2011.txt
+6,2011,paper,SIP Overload Control: A Feedback Control Approach,Luca De Cicco; Saverio Mascolo,,,feedback2011.txt
+6,2011,paper,Adaptive Virtual Resource Management with Fuzzy Model Predictive Control,Lixi Wang; Ming Zhao; Jing Xu; José A. B. Fortes,,,feedback2011.txt
+6,2011,paper,Case Studies in Discrete Control for Autonomic System Administration,Fabienne Boyer; Noël De Palma; Gwenaël Delaval; Olivier Gruber; Éric Rutten,,,feedback2011.txt
+7,2012,keynote,Keynote,Jeffrey O. Kephart,,,feedback2012.txt
+7,2012,paper,Towards a Passivity Framework for Power Control and Response Time Management in Cloud Computing,Michael D. Lemmon,,,feedback2012.txt
+8,2013,keynote,Research Challenges in Feedback Computing: An Interdisciplinary Agenda,Tarek F. Abdelzaher,,,feedback2013.txt
+8,2013,session,Cloud Computing,Martina Maggio,,,feedback2013.txt
+8,2013,paper,Modeling Mobile Cloud Computing Using Greenmetrics,Jong Hoon Ahnn; Miodrag Potkonjak,Cloud Computing,,feedback2013.txt
+8,2013,paper,On the Stability of a Market-Oriented Cloud Computing Model with Time-Varying Workloads,José-Marcio Luna; Chaouki T. Abdallah; Gregory L. Heileman,Cloud Computing,,feedback2013.txt
+8,2013,paper,Online Resource Management for Data Center with Energy Capping,A. Hasan Mahmud; Shaolei Ren,Cloud Computing,,feedback2013.txt
+8,2013,session,Resource Control,Éric Rutten,,,feedback2013.txt
+8,2013,paper,Adaptive Control of Apache Web Server,Erik Reed; Abe Ishihara; Ole J. Mengshoel,Resource Control,,feedback2013.txt
+8,2013,paper,Two-level Throughput and Latency IO Control for Parallel File Systems,Yiqi Xu; Ming Zhao,Resource Control,,feedback2013.txt
+8,2013,paper,Towards Model-based Management of Database Fragmentation,Asim Ali; Rui Jia; Abdelkarim Erradi; Sherif Abdelwahed; Rachid Hadjidj,Resource Control,,feedback2013.txt
+8,2013,session,Challenge Papers,Ole J. Mengshoel,,,feedback2013.txt
+8,2013,paper,Cyber Physical System Challenges for Human-in-the-Loop Control,Sirajum Munir; John A. Stankovic; Chieh-Jan Mike Liang; Shan Lin,Challenge Papers,,feedback2013.txt
+8,2013,paper,Mobile Computing: Challenges and Opportunities for Autonomy and Feedback,Ole J. Mengshoel; Bob Iannucci; Abe Ishihara,Challenge Papers,,feedback2013.txt
+8,2013,paper,The Challenge of Cloud Control,Maria Kihl; Erik Elmroth; Johan Tordsson; Karl-Erik Årzén; Anders Robertsson,Challenge Papers,,feedback2013.txt
+8,2013,session,Systems and Tools,Zhikui Wang,,,feedback2013.txt
+8,2013,paper,A Control Theoretic Approach to Analyzing Peer-to-Peer Searching,Gang Ding,Systems and Tools,,feedback2013.txt
+8,2013,paper,Discrete Control for the Internet of Things and Smart Environments,Mengxuan Zhao; Gilles Privat; Éric Rutten; Hassane Alla,Systems and Tools,,feedback2013.txt
+8,2013,paper,ARPE: A Tool To Build Equation Models of Computing Systems,Martina Maggio; Henry Hoffmann,Systems and Tools,,feedback2013.txt
+9,2014,session,Keynote,Bhuvan Urgaonkar,,,feedback2014.txt
+9,2014,keynote,Resource Allocation and Networking in Clouds and Data Centers,R. Srikant,Keynote,,feedback2014.txt
+9,2014,session,Storage,Jie Liu,,,feedback2014.txt
+9,2014,paper,Feedback Computing in Leadership Compute Systems,Raghul Gunasekaran; Youngjae Kim,Storage,,feedback2014.txt
+9,2014,paper,Group-based Energy Adaptation for Storage Systems,Muthukumar Murugan; Krishna Kant; Ajaykrishna Raghavan; David H. C. Du,Storage,,feedback2014.txt
+9,2014,paper,Load Balancing of Heterogeneous Workloads in Memcached Clusters,Wei Zhang; Jinho Hwang; Timothy Wood; K. K. Ramakrishnan; H. Howie Huang,Storage,,feedback2014.txt
+9,2014,session,Energy,Christopher Stewart,,,feedback2014.txt
+9,2014,paper,Energy Efficient Soft Real-Time Computing through Cross-Layer Predictive Control,Guangyi Cao; Arun Ravindran,Energy,,feedback2014.txt
+9,2014,paper,A Bidding Game for Generators in the Presence of Flexible Demand,Jayaram Raghuram; George Kesidis; Christopher Griffin; Karl N. Levitt; David J. Miller; Jeff Rowe; Anna Scaglione,Energy,,feedback2014.txt
+9,2014,paper,E-cubed: End-to-End Energy Management of Virtual Desktop Infrastructure with Guaranteed Performance,Xing Fu; Tariq Magdon-Ismail; Vikram Makhija; Rishi Bidarkar; Anne M. Holler,Energy,,feedback2014.txt
+9,2014,paper,Demand Response of Data Centers: A Real-time Pricing Game Between Utilities in Smart Grid,Nguyen Hoang Tran; Shaolei Ren; Zhu Han; Sungman Jang; Seung Il Moon; Choong Seon Hong,Energy,,feedback2014.txt
+9,2014,session,Potpourri,Timothy Wood,,,feedback2014.txt
+9,2014,paper,A Model-based Approach to Self-Protection in SCADA Systems,Qian Chen; Sherif Abdelwahed,Potpourri,,feedback2014.txt
+9,2014,paper,Utility-Based Control Feedback in a Digital Library Search Engine: Cases in CiteSeerX,Jian Wu; Alexander Ororbia; Kyle Williams; Madian Khabsa; Zhaohui Wu; C. Lee Giles,Potpourri,,feedback2014.txt
+9,2014,paper,From the Outside Looking In: Probing Web APIs to Build Detailed Workload Profiles,Nan Deng; Zichen Xu; Christopher Stewart; Xiaorui Wang,Potpourri,,feedback2014.txt
+11,2016,session,Feed the Cyborg,,,,feedback2016.txt
+11,2016,invited,A Control-Theoretic Approach for Dynamic Adaptive Video Streaming over HTTP,Bruno Sinopoli,Feed the Cyborg,,feedback2016.txt
+11,2016,paper,Model Predictive Prior Reinforcement Learning for a Heat Pump Thermostat,K. Peng; Clayton T. Morrison,Feed the Cyborg,,feedback2016.txt
+11,2016,paper,Detecting and Isolating Attacks of Deception in Networked Control Systems,Kiriakos Kiriakidis; Tracie Severson; Brian Connett,Feed the Cyborg,,feedback2016.txt
+11,2016,session,Feedback-Driven Analytics,,,,feedback2016.txt
+11,2016,invited,Modeling and Control of Online Advertising,Niklas Karlsson,Feedback-Driven Analytics,,feedback2016.txt
+11,2016,paper,Modeling and Performance management of a Virtualized Web-server,D. Singh; S. Krishna; Ramkrishna Pasumarthy,Feedback-Driven Analytics,,feedback2016.txt
+11,2016,session,Can the Cloud Accept Feedback? Gracefully?,,,,feedback2016.txt
+11,2016,invited,Optimal Feedback Control of Computing Systems under Uncertainty,Mark S. Squillante,Can the Cloud Accept Feedback? Gracefully?,,feedback2016.txt
+11,2016,paper,Multi-Resource Scheduling with Consideration of Differential Services in Multi-Tenant Sharing,S. Zhang; Jianguo Yao,Can the Cloud Accept Feedback? Gracefully?,,feedback2016.txt
+11,2016,paper,"Adaptive Optimal Control of MapReduce Performance, Availability and Costs",Sophie Cerf; Mihaly Berekmeri; Bogdan Robu; Nicolas Marchand; Sara Bouchenak,Can the Cloud Accept Feedback? Gracefully?,,feedback2016.txt
