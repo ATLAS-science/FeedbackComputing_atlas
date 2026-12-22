@@ -1,0 +1,21 @@
+# Feedback Computing 2007 (2nd Feedback Computing), held with IM 2007
+# source: https://web.archive.org/web/2008/http://www.controlofsystems.org/febid2007/program.html (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+@keynote Sensor Network Control Challenges | Tarek F. Abdelzaher {Tarek F. Abdelzaher Dblpaxtarekfabdelzaher}
+@session Virtualized Platforms | Qian Wang
+AutoParam: Automated Control of Application-Level Performance in Virtualized Server Environments | Zhikui Wang {Zhikui Wang Dblpjjxdbij}; Xue Liu {Xue Liu Dblplxxueliu}; Alex Zhang {Alex Zhang Dblpigxefeb}; Christopher Stewart {Christopher Stewart Dblpjjxbhji}; Xiaoyun Zhu {Xiaoyun Zhu Dblpaaxgdhd}; Terence Kelly {Terence Kelly Dblpgexfhgf}
+DPS: A Distributed Proportional-Share Scheduler in Computing Clusters | Chang-Hao Tsai {Chang-Hao Tsai Dblpfgxcifb}; Kang G. Shin {Kang G. Shin Dblpsxkanggshin}
+Adaptation of CCM Applications Based on Lightweight OS Virtualization | Jacek Cala {Jacek Cala Dblphixgbgd}; Lukasz Kubica {Lukasz Kubica Dblpdiexbhbi}; Wojciech Wisniowski; Krzysztof Zieliński {Krzysztof Zieliński Dblpgdxhge}
+Nice Resource Reservations in Linux | Martin Ohlin; Martin Kjær {Martin Kjær Dblpdeexijgd}
+@session Server Performance Control | Anton Cervin {Anton Cervin Dblpcixbaaj}
+An LPV Approach to Performance Control of Web Servers Under Self-Similar Workloads | Wubi Qin {Wubi Qin Dblpdexdhfd}; Qian Wang; Anand Sivasubramaniam {Anand Sivasubramaniam Dblphcxddfg}
+SISO PIDF Controller in an Energy-efficient Multi-tier Web Server Cluster for E-commerce | Luciano Bertini {Luciano Bertini Dblpcbxbcfc}; Julius Leite {Julius Leite Dblpbaxfjfj}; Daniel Mossé {Daniel Mossé Dblpmxdanielmosse}
+Toward Adaptive Control of QoS-Importance Decoupled Real-Time Systems | Mehdi Amirijoo {Mehdi Amirijoo Dblpdgxceeh}; Per Brännström; Jörgen Hansson {Jörgen Hansson Dblphxjorgenhansson}; Svante Gunnarsson {Svante Gunnarsson Dblpgaxdigi}; Sang Son {Sang Son Dblpsxsanghyukson}
+@session Networks and Beyond | Xiaoyun Zhu {Xiaoyun Zhu Dblpaaxgdhd}
+Design of Lyapunov based controllers as TCP AQM | Yann Labit {Yann Labit Dblpbhxejjh}; Yassine Ariba {Yassine Ariba Dblpchxfifh}; Frédéric Gouaisbaut {Frédéric Gouaisbaut Dblpeaxegjc}
+Control Computing Systems as Queueing Systems: The Case of Optimal Dropping Strategy for Internet Routers | Xue Liu {Xue Liu Dblplxxueliu}; Wenbo He
+Control Theory for Service Systems | Yixin Diao {Yixin Diao Dblpeixghbj}
+@poster Dynamic Rate Adaptation: A Method to Improve Operational Flexibility in Distributed Control Systems | A. Antunes; Paulo Pedreiras {Paulo Pedreiras Dblpggxgiea}; Luís Almeida {Luís Almeida Dblpaxluisalmeida}; A. Mota
+@poster A Preliminary Approach to Feedback Control of Server-Based Real-Time Systems | Manel Velasco {Manel Velasco Dblpjcxbghe}; Pau Martí {Pau Martí Dblpfdxbcff}
+@poster Topics on Event-Based Control and Response-Time Control of Server Systems | Anton Cervin {Anton Cervin Dblpcixbaaj}; Karl-Erik Årzén {Karl-Erik Årzén Dblpgbxgafg}; Anders Robertsson {Anders Robertsson Dblpgjxcceh}; Martin Kjær {Martin Kjær Dblpdeexijgd}; Maria Kihl {Maria Kihl Dblpgcxbabc}
+@panel Control in Computing Systems - the Next Frontier | Anders Robertsson {Anders Robertsson Dblpgjxcceh}; Tarek F. Abdelzaher {Tarek F. Abdelzaher Dblpaxtarekfabdelzaher}; Anton Cervin {Anton Cervin Dblpcixbaaj}; Maheswaran Surendra {Maheswaran Surendra Dblpejxiij}; Xiaoyun Zhu {Xiaoyun Zhu Dblpaaxgdhd}
