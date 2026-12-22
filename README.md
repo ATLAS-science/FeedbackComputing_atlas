@@ -1,6 +1,6 @@
 # Feedback Computing (FeBID) Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/FeedbackComputing_atlas/**
+**Open the atlas: https://atlas-science.github.io/FeedbackComputing_atlas/**
 
 A map of the people of **Feedback Computing, the International Workshop on Feedback Computing**: a workshop on feedback control in computers: a system measures itself and corrects itself, like a thermostat.
 

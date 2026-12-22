@@ -3,8 +3,8 @@ id: feedback
 short: "Feedback Computing (FeBID)"
 name: "International Workshop on Feedback Computing"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/FeedbackComputing_atlas
-site: https://zebozebo702.github.io/FeedbackComputing_atlas/
+repo: https://github.com/ATLAS-science/FeedbackComputing_atlas
+site: https://atlas-science.github.io/FeedbackComputing_atlas/
 intro: >-
   Every circle is a person who gave a paper or a talk at Feedback Computing, the International Workshop on Feedback Computing:
   a workshop on feedback control in computers: a system measures itself and corrects itself, like a thermostat. Until 2011 it was called FeBID, the International Workshop on Feedback Control Implementation and Design in Computing Systems and Networks. It met with NOMS (2006), IM (2007), SIGMETRICS (2008), CPS Week (2009 and 2015), EuroSys (2010), and with ICAC in 2011-2014, 2016 and 2017.
